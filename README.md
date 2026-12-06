@@ -25,39 +25,7 @@
 
 ## English
 
-A nonprofit community edition of **1 in 100 Billion**, originally created by Shenhu Xiaode. This edition expands the modern Chinese and Mexican rosters and adds name search, collection filters, JSON save transfer, and a separate cheat-mode save. Enter the public invitation code above on the game website.
-
-## 免责声明 · Disclaimer
-
-本作是独立制作的非商业社区修订版，原作及相关素材归原作者所有。
-
-This is an independent, noncommercial community edition. The original game and its assets belong to their respective creators.
-
-人物资料经过简化，仅供娱乐。卡片评分、稀有度、天赋和抽取概率均为游戏设定，请以可靠史料为准。
-
-Biographical details are simplified for entertainment. Ratings, rarity, talents, and draw rates are game mechanics. Consult reliable historical sources for factual information.
-
-作品按现状提供。若发现资料错误或有权利相关问题，可在 GitHub 提出。
-
-The game is provided as is. Please report factual errors or rights concerns on GitHub.
-
-[在 GitHub 反馈 / Report on GitHub](https://github.com/ZXYKE0/1000billioncards2026-modern-china-cheat-mode-save-export-searchable-collection/issues)
-
-## 免责声明 · Disclaimer
-
-本作是独立制作的非商业社区修订版，原作及相关素材归原作者所有。
-
-This is an independent, noncommercial community edition. The original game and its assets belong to their respective creators.
-
-人物资料经过简化，仅供娱乐。卡片评分、稀有度、天赋和抽取概率均为游戏设定，请以可靠史料为准。
-
-Biographical details are simplified for entertainment. Ratings, rarity, talents, and draw rates are game mechanics. Consult reliable historical sources for factual information.
-
-作品按现状提供。若发现资料错误或有权利相关问题，可在 GitHub 提出。
-
-The game is provided as is. Please report factual errors or rights concerns on GitHub.
-
-[在 GitHub 反馈 / Report on GitHub](https://github.com/ZXYKE0/1000billioncards2026-modern-china-cheat-mode-save-export-searchable-collection/issues)
+A nonprofit community edition of **1 in 100 Billion**, originally created by Shenhu Xiaode. This edition expands the modern Chinese and Mexican rosters and adds name search, collection filters, JSON save transfer, and a separate cheat-mode save. Use the public invitation code above on the game website.
 
 ## 免责声明 · Disclaimer
 
