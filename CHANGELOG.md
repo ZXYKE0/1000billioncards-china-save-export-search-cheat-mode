@@ -16,6 +16,8 @@
 
 - **卡面拖动与长按开包**：拖动卡面可查看背后特效。长按连续开启，只显示「打开所有卡包」按钮，松手后保留 12 秒。保存时同步保留最近进度的浏览器副本。
 
+- **动画效果设置**：「关于」新增完整动画、跟随系统和减少动画选项。电脑端默认完整播放。
+
 ## English
 
 Version 2.0 expands the historical roster, adds name search and collection filters, improves pack opening and milestone rewards, and introduces JSON save transfer and a separate cheat mode. The web edition includes an updated player letter and a pixel globe favicon.
@@ -25,3 +27,5 @@ The bilingual title, disclaimer, and public invitation code are shown on the rel
 Existing browser saves carry through updates. The game keeps a local recovery copy. The entry screen now gives a text-only invitation hint, and the bilingual disclaimer includes details about credits, game data, and save storage.
 
 Drag the card to reveal the effects beneath it. Holding the auto-open button shows a separate Open all packs action for 12 seconds after release. The local recovery copy now follows the latest successful save.
+
+About now has Full animations, Follow system, and Reduced animations options. Full animations are enabled by default.
