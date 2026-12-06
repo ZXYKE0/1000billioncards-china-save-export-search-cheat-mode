@@ -14,6 +14,8 @@
 - **更新时保留存档**：沿用原有浏览器存档，增加本地恢复副本，并在检测到另一个标签页已保存时保护较新的进度。
 - **试玩提示与说明**：入口改为文本提示，游戏和 GitHub 补充中英文免责声明。
 
+- **卡面拖动与长按开包**：拖动卡面可查看背后特效。长按连续开启，只显示「打开所有卡包」按钮，松手后保留 12 秒。保存时同步保留最近进度的浏览器副本。
+
 ## English
 
 Version 2.0 expands the historical roster, adds name search and collection filters, improves pack opening and milestone rewards, and introduces JSON save transfer and a separate cheat mode. The web edition includes an updated player letter and a pixel globe favicon.
@@ -21,3 +23,5 @@ Version 2.0 expands the historical roster, adds name search and collection filte
 The bilingual title, disclaimer, and public invitation code are shown on the release website.
 
 Existing browser saves carry through updates. The game keeps a local recovery copy. The entry screen now gives a text-only invitation hint, and the bilingual disclaimer includes details about credits, game data, and save storage.
+
+Drag the card to reveal the effects beneath it. Holding the auto-open button shows a separate Open all packs action for 12 seconds after release. The local recovery copy now follows the latest successful save.
