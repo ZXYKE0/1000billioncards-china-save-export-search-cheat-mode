@@ -18,6 +18,9 @@
 
 - **动画效果设置**：「关于」新增完整动画、跟随系统和减少动画选项。电脑端默认完整播放。
 
+- **后台开包与一键领取**：连续开包可在切换标签页时继续，市场可一键领取可用卡包，墨西哥地区卡池扩充三张双语卡。
+- **首页动画档位**：标题下新增完整动画、部分动画和快速动画。快速动画使用普通卡音效，连开仅遇到既定名人短暂停留。
+
 ## English
 
 Version 2.0 expands the historical roster, adds name search and collection filters, improves pack opening and milestone rewards, and introduces JSON save transfer and a separate cheat mode. The web edition includes an updated player letter and a pixel globe favicon.
@@ -29,3 +32,5 @@ Existing browser saves carry through updates. The game keeps a local recovery co
 Drag the card to reveal the effects beneath it. Holding the auto-open button shows a separate Open all packs action for 12 seconds after release. The local recovery copy now follows the latest successful save.
 
 About now has Full animations, Follow system, and Reduced animations options. Full animations are enabled by default.
+
+Auto-opening now continues in background tabs, the market has a claim-all action, and Mexico has three new bilingual cards. The homepage offers Full animations, Partial animations, and Fast animations. Fast animations uses the common-card sound and pauses only for historical figures.
