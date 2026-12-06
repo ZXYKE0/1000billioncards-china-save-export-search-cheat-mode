@@ -1,4 +1,4 @@
-# 1000亿分之一 · 1 in 100 Billion
+# 1000亿分之一 · 中国近代、存档导出、图鉴搜索、作弊模式｜1 in 100 Billion · Modern China, Save Export, Card Search, and Cheat Mode
 
 ## 公开邀请码 · Public invitation code
 
@@ -14,7 +14,7 @@
 
 - 按姓名搜索人物，按稀有度或国家／地区筛选。打开结果默认查看 20 岁，卡面下方的年龄轴可切换年龄。
 - 在图鉴中筛选已收集的名人，升级时选择地区名人包，也可以一次打开全部库存卡包。
-- 通过「关于」导出或导入 JSON 存档。进度保存在当前浏览器。
+- 通过「关于」导出或导入 JSON 存档。同一浏览器和网址上的更新会继续读取旧存档。
 - 在语言选择菜单旁进入作弊模式。它有独立存档，支持浏览所有卡包及分享人物二维码。
 
 ## 原作
@@ -29,16 +29,34 @@ A nonprofit community edition of **1 in 100 Billion**, originally created by She
 
 ## 免责声明 · Disclaimer
 
-本作是独立制作的非商业社区修订版，原作及相关素材归原作者所有。
+### 制作与版权 · Credits and rights
 
-This is an independent, noncommercial community edition. The original game and its assets belong to their respective creators.
+本作为独立制作的非商业社区修订版。原作由神户小德创作，原作及相关素材的权利归各自权利人所有。社区修订版的内容及运营由维护者负责。
 
-人物资料经过简化，仅供娱乐。卡片评分、稀有度、天赋和抽取概率均为游戏设定，请以可靠史料为准。
+This is an independent, noncommercial community edition. Shenhu Xiaode created the original game. Rights to the original game and its assets remain with their respective holders. The community edition is maintained independently.
 
-Biographical details are simplified for entertainment. Ratings, rarity, talents, and draw rates are game mechanics. Consult reliable historical sources for factual information.
+### 人物资料 · Biographical information
 
-作品按现状提供。若发现资料错误或有权利相关问题，可在 GitHub 提出。
+游戏中的生卒年、职业、地区标注和人物介绍经过整理，可能有简化、遗漏或误差。请以可靠史料为准。游戏中的人物呈现不代表当事人、其亲属或相关机构的立场。
 
-The game is provided as is. Please report factual errors or rights concerns on GitHub.
+Biographical summaries, dates, occupations, and region labels may be simplified, incomplete, or inaccurate. Check reliable historical sources for factual information. The portrayals do not speak for the people depicted, their families, or relevant institutions.
 
-[在 GitHub 反馈 / Report on GitHub](https://github.com/ZXYKE0/1000billioncards2026-modern-china-cheat-mode-save-export-searchable-collection/issues)
+### 卡片与玩法 · Cards and gameplay
+
+卡片数值、天赋、排名、稀有度与抽取概率为游戏设定，仅供娱乐。评分不宜作为对现实人物的评价。卡片、礼包和等级均无现金价值。
+
+Ratings, talents, rankings, rarity, and draw rates are game mechanics for entertainment. Card ratings are not assessments of real people. Cards, packs, and levels have no cash value.
+
+### 浏览器存档 · Browser saves
+
+进度保存在当前浏览器和站点下。使用同一浏览器和网址可继续游戏；换设备、换浏览器、换网址或清除网站数据前，请在「关于」导出 JSON，保管好文件。
+
+Progress is stored in the current browser for this site. Use the same browser and address to continue. Before changing devices, browsers, or addresses, or clearing site data, export a JSON copy from About and keep it safe.
+
+### 纠错与反馈 · Corrections and feedback
+
+本作按现状提供，人物资料的准确性、服务的持续可用性和浏览器数据的长期保存均无保证。若发现资料问题、显示问题或权利相关问题，请在项目反馈区提供页面、具体内容和参考来源。分享截图或存档前，请先检查里面是否包含你希望保留私密的信息。
+
+The game is provided as is. The project cannot guarantee the accuracy of all entries, uninterrupted availability, or long-term retention of browser data. To report an error, display issue, or rights concern, provide the affected page, details, and relevant sources in the project’s feedback area. Review screenshots and save files for information you want to keep private before sharing them.
+
+[在 GitHub 反馈 / Report on GitHub](https://github.com/ZXYKE0/1000billioncards-china-save-export-search-cheat-mode/issues)

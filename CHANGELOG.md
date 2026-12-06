@@ -11,8 +11,13 @@
 
 - **界面说明**：更新中英文标题和免责声明，突出 GitHub 邀请码入口。
 
+- **更新时保留存档**：沿用原有浏览器存档，增加本地恢复副本，并在检测到另一个标签页已保存时保护较新的进度。
+- **试玩提示与说明**：入口改为文本提示，游戏和 GitHub 补充中英文免责声明。
+
 ## English
 
 Version 2.0 expands the historical roster, adds name search and collection filters, improves pack opening and milestone rewards, and introduces JSON save transfer and a separate cheat mode. The web edition includes an updated player letter and a pixel globe favicon.
 
 The bilingual title, disclaimer, and public invitation code are shown on the release website.
+
+Existing browser saves carry through updates. The game keeps a local recovery copy. The entry screen now gives a text-only invitation hint, and the bilingual disclaimer includes details about credits, game data, and save storage.
