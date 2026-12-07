@@ -1,11 +1,5 @@
 # 1000亿分之一 · 中国近代、存档导出、图鉴搜索、作弊模式｜1 in 100 Billion · Modern China, Save Export, Card Search, and Cheat Mode
 
-## 公开邀请码 · Public invitation code
-
-**`100BCARDS-2026`**
-
-打开游戏，输入上方邀请码即可开始。 Enter the code above on the game website to play.
-
 [在线游玩](https://www.1000billioncards2026.online/) · [备用入口](https://1000billioncards2026.pages.dev/) · [2.0 更新说明](./CHANGELOG.md)
 
 中国近代 · 可以开启作弊版 · 可导出存档 · 可搜索图鉴
@@ -25,7 +19,7 @@
 
 ## English
 
-A nonprofit community edition of **1 in 100 Billion**, originally created by Shenhu Xiaode. This edition expands the modern Chinese and Mexican rosters and adds name search, collection filters, JSON save transfer, and a separate cheat-mode save. Use the public invitation code above on the game website.
+A nonprofit community edition of **1 in 100 Billion**, originally created by Shenhu Xiaode. This edition expands the modern Chinese and Mexican rosters and adds name search, collection filters, JSON save transfer, and a separate cheat-mode save. Open the game website to play.
 
 ## 免责声明 · Disclaimer
 

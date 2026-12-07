@@ -34,3 +34,10 @@ Drag the card to reveal the effects beneath it. Holding the auto-open button sho
 About now has Full animations, Follow system, and Reduced animations options. Full animations are enabled by default.
 
 Auto-opening now continues in background tabs, the market has a claim-all action, and Mexico has three new bilingual cards. The homepage offers Full animations, Partial animations, and Fast animations. Fast animations uses the common-card sound and pauses only for historical figures.
+
+- 部分动画和快速动画下，宝箱奖励直接进入托盘，跳过音效与动画。
+- 电脑端搜索与图鉴支持查看完整卡面，较矮窗口可滚动查看。调整部分名人卡资料。
+- 市场一键领取按钮移到货架倒计时右侧并加宽。
+- 网页版支持直接进入，下载的本地版可离线游玩。
+
+Chest rewards go straight to the tray in partial and fast modes. Desktop card details scroll in shorter windows. Updated historical card data and widened the claim button beside the shelf countdown. Open the web game directly or download the standalone edition to play offline.
