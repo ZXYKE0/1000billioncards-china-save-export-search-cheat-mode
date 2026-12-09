@@ -9,7 +9,8 @@
 - 按姓名搜索人物，按稀有度或国家／地区筛选。打开结果默认查看 20 岁，卡面下方的年龄轴可切换年龄。
 - 已加入美国历届已故总统、副总统和主要选举对手，并统一重评美国政治人物卡。
 - 在图鉴中筛选已收集的名人，升级时选择地区名人包，也可以一次打开全部库存卡包。
-- 每 50 级可领取一张固定出 UR 的「历史传承包」，卡池为 75% 历史人物与 25% 随机生成人物。
+- 每 50 级可领取一张固定出 UR 的「历史传承包」，卡池为 80% 历史人物与 20% 随机生成人物。
+- 历史传承包拥有「传世」「鉴古」「新星」三项独立成就。
 - 通过「关于」导出或导入 JSON 存档。同一浏览器和网址上的更新会继续读取旧存档。
 - 在语言选择菜单旁进入作弊模式。它有独立存档，支持浏览所有卡包及分享人物二维码。
 
@@ -21,7 +22,7 @@
 
 ## English
 
-A nonprofit community edition of **1 in 100 Billion**, originally created by Shenhu Xiaode. This edition expands the modern Chinese, Mexican, and American political rosters and adds name search, collection filters, JSON save transfer, and a separate cheat-mode save. Every 50 levels grants a Legacy Pack that always contains a UR card, with a 75% historical and 25% generated-character pool. Open the game website to play.
+A nonprofit community edition of **1 in 100 Billion**, originally created by Shenhu Xiaode. This edition expands the modern Chinese, Mexican, and American political rosters and adds name search, collection filters, JSON save transfer, and a separate cheat-mode save. Every 50 levels grants a Legacy Pack that always contains a UR card, with an 80% historical and 20% generated-character pool. Legacy Packs also have dedicated achievement tracks. Open the game website to play.
 
 ## 免责声明 · Disclaimer
 
