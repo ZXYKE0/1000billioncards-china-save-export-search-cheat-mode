@@ -1,5 +1,6 @@
 # 2.0 版本
 
+- **美国选举人物**：补充已故美国总统、副总统与历届主要竞选对手，并重新平衡美国政治人物卡。
 - **历史人物卡**：扩充中国近代和墨西哥人物卡，更新属性、天赋、稀有度与对应卡池。
 - **人物搜索与图鉴**：姓名和别名匹配，国家／地区及稀有度筛选，搜索结果支持翻页。打开人物卡默认查看 20 岁，年龄轴可拖动。图鉴可筛选名人并查看收集进度。
 - **卡包与奖励**：新增地区名人包与等级奖励托盘。连续开包展示每张卡，同类卡包连续播放，切换类型时停顿。长按连续开包可一次打开全部库存卡包。
@@ -24,6 +25,8 @@
 ## English
 
 Version 2.0 expands the historical roster, adds name search and collection filters, improves pack opening and milestone rewards, and introduces JSON save transfer and a separate cheat mode. The web edition includes an updated player letter and a pixel globe favicon.
+
+The American political roster now includes deceased U.S. presidents, vice presidents, and major historical electoral opponents, with a new rarity balance.
 
 The bilingual title, disclaimer, and public invitation code are shown on the release website.
 
