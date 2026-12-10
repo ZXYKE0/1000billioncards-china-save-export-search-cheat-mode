@@ -5,11 +5,12 @@
 中国近代 · 可以开启作弊版 · 可导出存档 · 可搜索图鉴
 
 [罗马新增人物核对表（170 人，Excel）](./罗马新增人物_170人.xlsx)
+[东罗马新增人物核对表（100 人，Excel）](./东罗马新增人物_100人.xlsx)
 
 ## 主要功能
 
 - 按姓名搜索人物，按稀有度或国家／地区筛选。打开结果默认查看 20 岁，卡面下方的年龄轴可切换年龄。
-- 已加入 170 位罗马共和国与罗马帝国人物及三种罗马卡包。可筛选查看完整数值、天赋、职业、生卒年、来源与 UR 双语愿望核对表。
+- 已加入 170 位罗马共和国与罗马帝国人物、100 位东罗马人物，以及罗马、东罗马和统一罗马名人包。职业按年龄显示单一岗位，每个岗位有通用“此时的愿望”。可筛选查看完整数值、天赋、职业阶段、生卒年、来源与愿望核对表。
 - 已加入美国历届已故总统、副总统和主要选举对手，并统一重评美国政治人物卡。
 - 在图鉴中筛选已收集的名人，升级时选择地区名人包，也可以一次打开全部库存卡包。
 - 每 50 级可领取一张固定出 UR 的「历史传承包」，卡池为 80% 历史人物与 20% 随机生成人物。
@@ -25,7 +26,7 @@
 
 ## English
 
-A nonprofit community edition of **1 in 100 Billion**, originally created by Shenhu Xiaode. This edition expands the modern Chinese, Mexican, American, and Roman historical rosters and adds name search, collection filters, JSON save transfer, and a separate cheat-mode save. The 170-person Roman roster includes emperors, consuls, generals, and civil officials, with dedicated Roman Packs and a filterable bilingual workbook for review. Every 50 levels grants a Legacy Pack that always contains a UR card, with an 80% historical and 20% generated-character pool. Legacy Packs also have dedicated achievement tracks. Open the game website to play.
+A nonprofit community edition of **1 in 100 Billion**, originally created by Shenhu Xiaode. This edition expands the modern Chinese, Mexican, American, Roman, and Eastern Roman historical rosters and adds name search, collection filters, JSON save transfer, and a separate cheat-mode save. Roman and Eastern Roman cards show one profession at a time by age, and every profession has a generic bilingual wish. The unified Roman Famous Pack includes original Roman and Byzantine cards plus both new rosters and is available in the level-10 milestone chooser and random shop shelf. Every 50 levels grants a Legacy Pack that always contains a UR card, with an 80% historical and 20% generated-character pool. Legacy Packs also have dedicated achievement tracks. Open the game website to play.
 
 ## 免责声明 · Disclaimer
 
