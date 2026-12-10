@@ -3,7 +3,7 @@
 - **东罗马人物与统一罗马名人包**：新增 100 位东罗马与拜占庭人物，并加入东罗马普通包、稀有包和名人包。「罗马名人包」现在同时包含原版罗马／拜占庭人物、新增罗马人物和新增东罗马人物，可在每 10 级的地区名人包选择中使用，也会在商店随机刷新。卡包使用紫金名人包构图，右下角为人像花冠。新增人物总评最高 165。
 - **职业分段愿望**：新增罗马与东罗马人物按年龄显示单一职业，不再用顿号并列职业；每个职业均有中英双语通用“此时的愿望”，UR 继续保留角色专属愿望。
 - **人物核对表**：原有《罗马新增人物_170人.xlsx》更新职业阶段，并新增《东罗马新增人物_100人.xlsx》，内含职业通用愿望和 UR 专属愿望页。
-- **罗马人物包**：新增 170 位罗马共和国与罗马帝国人物，覆盖皇帝、执政官、统帅和文官，并与既有中国、墨西哥及美国扩展人物去重。新增「罗马包」「稀有罗马包」「罗马名人包」，同步接入等级奖励、商店刷新和通用历史人物卡池。新增人物总评不超过 170，稀有度分布为 UR 9、SSR 50、SR 107、R 4。UR 的五项天赋全部进入前 100，每人至少一项进入前 50，并拥有独立的职业期与老年期愿望。
+- **罗马人物包**：新增 170 位罗马共和国与罗马帝国人物，覆盖皇帝、执政官、统帅和文官，并与既有中国、墨西哥及美国扩展人物去重。新增「罗马包」「稀有罗马包」「罗马名人包」，同步接入等级奖励、商店刷新和通用历史人物卡池。新增人物稀有度分布为 UR 9、SSR 50、SR 107、R 4。UR 的五项天赋全部进入前 100，每人至少一项进入前 50，并拥有独立的职业期与老年期愿望。
 - **罗马人物核对表**：新增《罗马新增人物_170人.xlsx》，可筛选查看完整名单、六维、总评、职业、生卒年、天赋、来源与 UR 双语愿望。
 - **美国选举人物**：补充已故美国总统、副总统与历届主要竞选对手，并重新平衡美国政治人物卡。
 - **UR 年龄愿望与历史传承包**：全部 UR 在不同年龄阶段轮换愿望；每 50 级可领取固定出 UR 的历史传承包，采用炫彩卡面、黄金名人包同款圆形章框、45° 倾斜的厚重银色花冠戒徽记和无白边光晕，并排除在商店随机刷新之外。戒指包含银质宽戒圈，金色叶冠编织与中央花冠位于上半侧，素银戒背位于下半侧。传承包概率为 80% 历史人物、20% 随机生成人物，并拥有「传世」「鉴古」「新星」三项独立成就。
@@ -36,7 +36,7 @@ The Eastern Roman roster adds 100 deceased emperors, generals, officials, cleric
 
 Roman and Eastern Roman cards now show one profession at a time by age. Each profession has a bilingual generic wish, while UR cards retain their character-specific wishes. Updated review workbooks list every character, profession stage, talent, source, and wish.
 
-The Roman roster adds 170 deceased figures from the Roman Republic and Empire, including emperors, consuls, generals, and civil officials. Roman, Rare Roman, and Roman Famous Packs appear in the shop, milestone choices, and the shared historical pool. New Roman cards are capped at 170. The nine Roman UR cards each have five talents ranked in the top 100, with at least one in the top 50, plus character-specific career and elder-age wishes. A filterable 170-person workbook includes the complete stats, professions, sources, and bilingual UR wishes.
+The Roman roster adds 170 deceased figures from the Roman Republic and Empire, including emperors, consuls, generals, and civil officials. Roman, Rare Roman, and Roman Famous Packs appear in the shop, milestone choices, and the shared historical pool. The nine Roman UR cards each have five talents ranked in the top 100, with at least one in the top 50, plus character-specific career and elder-age wishes. A filterable 170-person workbook includes the complete stats, professions, sources, and bilingual UR wishes.
 
 The American political roster now includes deceased U.S. presidents, vice presidents, and major historical electoral opponents, with a new rarity balance.
 
