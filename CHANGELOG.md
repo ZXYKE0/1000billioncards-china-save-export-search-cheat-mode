@@ -11,6 +11,7 @@
 - **辛辛那提斯评分**：辛辛那提斯总评由 155 调整为 160，继续保留 UR 等级与原有专属愿望。
 - **GitHub 展示页更新**：GitHub 首页和 README 重新设计，加入真实游戏截图、玩法说明、在线试玩、离线下载和反馈入口。
 - **罗马 UR 总评下限**：戴克里先、尤利安与奥勒良统一提升至 160。新增罗马人物的全部 UR 现在均不低于 160。
+- **历史传承包随机 UR 修复**：随机生成 UR 现在使用真实达到 160–173 分的属性、总分和天赋，并在图鉴与重新读档后继续保持 UR。生成人物标记会随存档保存。
 - **历史人物卡**：扩充中国近代和墨西哥人物卡，更新属性、天赋、稀有度与对应卡池。
 - **人物搜索与图鉴**：姓名和别名匹配，国家／地区及稀有度筛选，搜索结果支持翻页。打开人物卡默认查看 20 岁，年龄轴可拖动。图鉴可筛选名人并查看收集进度。
 - **卡包与奖励**：新增地区名人包与等级奖励托盘。连续开包展示每张卡，同类卡包连续播放，切换类型时停顿。长按连续开包可一次打开全部库存卡包。
@@ -53,6 +54,8 @@ Cincinnatus now has a total rating of 160 instead of 155 while remaining UR and 
 The GitHub landing page and README now show real gameplay screenshots, feature summaries, direct play and offline download links, and a feedback path.
 
 Diocletian, Julian, and Aurelian now each have a total rating of 160. Every UR card in the new Roman roster is now rated at least 160.
+
+Generated UR cards from Legacy Packs now use genuine UR-level attributes, talents, and total scores between 160 and 173. Their source marker is stored with the save, so they remain UR in the collection and after reloading.
 
 The bilingual title, disclaimer, and public invitation code are shown on the release website.
 
