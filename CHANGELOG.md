@@ -9,6 +9,7 @@
 - **UR 年龄愿望与历史传承包**：全部 UR 在不同年龄阶段轮换愿望；每 50 级可领取固定出 UR 的历史传承包，采用炫彩卡面、黄金名人包同款圆形章框、45° 倾斜的厚重银色花冠戒徽记和无白边光晕，并排除在商店随机刷新之外。戒指包含银质宽戒圈，金色叶冠编织与中央花冠位于上半侧，素银戒背位于下半侧。传承包概率为 80% 历史人物、20% 随机生成人物，并拥有「传世」「鉴古」「新星」三项独立成就。
 - **最高稀有等级与近期内容英文版**：历史传承包提升到最高卡包稀有等级。罗马与东罗马卡包、人物姓名、年龄职业、出生地、愿望、历史传承包领取提示与成就均补齐英文，并在首次以英文进入时直接生效。
 - **辛辛那提斯评分**：辛辛那提斯总评由 155 调整为 160，继续保留 UR 等级与原有专属愿望。
+- **GitHub 展示页更新**：GitHub 首页和 README 重新设计，加入真实游戏截图、玩法说明、在线试玩、离线下载和反馈入口。
 - **历史人物卡**：扩充中国近代和墨西哥人物卡，更新属性、天赋、稀有度与对应卡池。
 - **人物搜索与图鉴**：姓名和别名匹配，国家／地区及稀有度筛选，搜索结果支持翻页。打开人物卡默认查看 20 岁，年龄轴可拖动。图鉴可筛选名人并查看收集进度。
 - **卡包与奖励**：新增地区名人包与等级奖励托盘。连续开包展示每张卡，同类卡包连续播放，切换类型时停顿。长按连续开包可一次打开全部库存卡包。
@@ -47,6 +48,8 @@ All UR cards now rotate wishes at two-year age intervals. The new 50-level Legac
 Roman and Eastern Roman packs, character names, age-based professions, birthplaces, wishes, Legacy Pack claim prompts, and achievements now have complete English coverage. The full English dictionary loads before the first interface paint, including when the browser starts in English.
 
 Cincinnatus now has a total rating of 160 instead of 155 while remaining UR and retaining his dedicated wishes.
+
+The GitHub landing page and README now show real gameplay screenshots, feature summaries, direct play and offline download links, and a feedback path.
 
 The bilingual title, disclaimer, and public invitation code are shown on the release website.
 

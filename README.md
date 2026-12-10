@@ -1,64 +1,87 @@
-# 1000亿分之一 · 中国近代、存档导出、图鉴搜索、作弊模式｜1 in 100 Billion · Modern China, Save Export, Card Search, and Cheat Mode
+<div align="center">
 
-[在线游玩](https://www.1000billioncards2026.online/) · [备用入口](https://1000billioncards2026.pages.dev/) · [2.0 更新说明](./CHANGELOG.md)
+# 1000亿分之一
+### 历史人物收藏游戏 · 1 in 100 Billion
 
-中国近代 · 可以开启作弊版 · 可导出存档 · 可搜索图鉴
+**从人类历史中抽取一片人生。**
 
-[罗马新增人物核对表（170 人，Excel）](./罗马新增人物_170人.xlsx)
-[东罗马新增人物核对表（100 人，Excel）](./东罗马新增人物_100人.xlsx)
+[在线游玩](https://www.1000billioncards2026.online/) ·
+[下载单文件版](https://www.1000billioncards2026.online/_download) ·
+[更新日志](./CHANGELOG.md) ·
+[问题反馈](https://github.com/ZXYKE0/1000billioncards-china-save-export-search-cheat-mode/issues)
 
-## 主要功能
+<a href="https://www.1000billioncards2026.online/"><img src="./assets/screenshots/card.webp" width="310" alt="君士坦丁十一世 UR 卡片，显示年龄、寿命、六维、天赋和愿望"></a>
 
-- 按姓名搜索人物，按稀有度或国家／地区筛选。打开结果默认查看 20 岁，卡面下方的年龄轴可切换年龄。
-- 已加入 170 位罗马共和国与罗马帝国人物和 100 位东罗马人物，以及罗马、东罗马普通卡包和合并后的罗马名人包。普通罗马与东罗马卡包按标准稀有度概率抽取，大多数为生成人物。职业按年龄显示单一岗位，每个岗位有通用“此时的愿望”。出生地按现今国家或地区显示，君士坦丁堡出生人物按指定规则归入希腊。可筛选查看完整数值、天赋、职业阶段、生卒年、来源与愿望核对表。
-- 已加入美国历届已故总统、副总统和主要选举对手，并统一重评美国政治人物卡。
-- 在图鉴中筛选已收集的名人，升级时选择地区名人包，也可以一次打开全部库存卡包。
-- 每 50 级可领取一张固定出 UR 的「历史传承包」，卡池为 80% 历史人物与 20% 随机生成人物。
-- 历史传承包使用最高卡包稀有等级；近期卡包、人物、职业、愿望、出生地和领取提示均提供简体中文与英文。
-- 历史传承包拥有「传世」「鉴古」「新星」三项独立成就。
-- 通过「关于」导出或导入 JSON 存档。同一浏览器和网址上的更新会继续读取旧存档。
-- 在语言选择菜单旁进入作弊模式。它有独立存档，支持浏览所有卡包及分享人物二维码。
+免费 · 无需账号 · 浏览器直接运行 · 中文／English
 
-## 原作
+</div>
 
-原作由神户小德创作。本仓库发布非盈利社区修订版，并保留原作署名与作者主页。历史人物卡的属性、评分和稀有度为游戏设定。
+## 这是什么
 
-[Bilibili：神户小德](https://b23.tv/ZBTZSBK) · [小红书：双双最乖](https://xhslink.cn/o/9afbvI7vOw6)
+《1000亿分之一》是一款以真实历史人物为主题的浏览器收藏抽卡游戏。每张卡不是固定模板，而会显示人物在抽取时的年龄、六维属性、剩余寿命、一生寿命、职业、天赋和“此时的愿望”。
+
+同一人物在不同年龄可以呈现不同人生阶段。罗马与东罗马人物还会随年龄切换职业和职业愿望。你可以抽卡、比较人物、完成图鉴、寻找稀有天赋，也可以只打开搜索和作弊模式浏览人物资料。
+
+## 现在可以做什么
+
+| 功能 | 说明 |
+| --- | --- |
+| 历史人物抽卡 | 普通、稀有、名人、地区、年代与主题卡包，稀有度为 R / SR / SSR / UR |
+| 年龄轴 | 打开卡面后可切换不同年龄，不会超过人物寿命 |
+| 六维与天赋 | 体质、智力、幸福、名气、相貌、运气，以及最多 10 个排名天赋 |
+| 人物搜索 | 按姓名查找，并按稀有度和国家／地区筛选，结果按总评分排序 |
+| 收藏图鉴 | 收藏、筛选、查看收集比例，并可只显示既定历史名人 |
+| 连续开包 | 同类卡包连续播放，不同卡包之间停顿；长按后可打开全部库存 |
+| 存档迁移 | 浏览器自动保存，也可导出和导入 JSON 存档 |
+| 作弊模式 | 独立存档、完整货架、可重复领取卡片和人物分享 |
+| 地区名人包 | 黄金、中国、亚洲、美洲、欧洲和罗马名人包可选择与抽取 |
+| 历史传承包 | 每 50 级领取，固定获得 UR，使用最高稀有度与炫彩卡面 |
+
+## 实际界面
+
+<p align="center">
+  <img src="./assets/screenshots/home.webp" width="800" alt="游戏首页与基础包">
+</p>
+
+<table>
+  <tr>
+    <td width="52%" align="center"><img src="./assets/screenshots/market.webp" alt="市场、历史传承包和地区卡包"><br><sub>市场与历史传承包</sub></td>
+    <td width="48%" align="center"><img src="./assets/screenshots/search.webp" alt="按姓名、稀有度和国家地区搜索人物"><br><sub>人物搜索与筛选</sub></td>
+  </tr>
+</table>
+
+## 主要扩展
+
+- 中国近现代、墨西哥、美国、罗马共和国／帝国和东罗马历史人物扩展。
+- 中国、亚洲、美洲、欧洲与统一罗马名人包。
+- 年龄相关的职业与愿望，UR 角色拥有多组轮换愿望。
+- 搜索结果使用“人名 + 国家／地区 + 总评分”格式。
+- 所有新增人物使用独立连续编号，并尽量与原版及已有扩展人物去重。
+- 旧浏览器存档继续兼容；普通模式和作弊模式使用不同存档。
+
+人物核对表：
+
+- [罗马新增人物 170 人](./罗马新增人物_170人.xlsx)
+- [东罗马新增人物 100 人](./东罗马新增人物_100人.xlsx)
+
+## 开始游戏
+
+1. 打开 [在线版本](https://www.1000billioncards2026.online/)。
+2. 点击卡包，或向右拖动封口。
+3. 在图鉴中查看收藏；需要换设备时，从“关于”导出 JSON。
+
+也可以下载 [单文件离线版](https://www.1000billioncards2026.online/_download)，之后直接双击 HTML 运行。
 
 ## English
 
-A nonprofit community edition of **1 in 100 Billion**, originally created by Shenhu Xiaode. This edition expands the modern Chinese, Mexican, American, Roman, and Eastern Roman historical rosters and adds name search, collection filters, JSON save transfer, and a separate cheat-mode save. Roman and Eastern Roman cards show one profession at a time by age, and every profession has a generic bilingual wish. The unified Roman Famous Pack includes original Roman and Byzantine cards plus both new rosters and is available in the level-10 milestone chooser and random shop shelf. Every 50 levels grants a Legacy Pack that always contains a UR card, with an 80% historical and 20% generated-character pool. The Legacy Pack uses the highest pack rarity tier. Recent packs, cards, professions, wishes, birthplaces, and claim prompts are available in Simplified Chinese and English. Legacy Packs also have dedicated achievement tracks. Open the game website to play.
+**1 in 100 Billion** is a free browser-based historical figure collecting game. Draw a person at a specific age and inspect six attributes, remaining lifespan, total lifespan, profession, ranked talents, and the wish tied to that point in life.
 
-## 免责声明 · Disclaimer
+The community edition expands the Chinese modern-history, Mexican, American, Roman, and Eastern Roman rosters. It supports name search, rarity and country filters, an age slider, collection tracking, JSON save transfer, auto-opening, regional Famous Packs, a separate cheat mode, and a highest-rarity Legacy Pack that guarantees a UR card.
 
-### 制作与版权 · Credits and rights
+[Play online](https://www.1000billioncards2026.online/) · [Download offline](https://www.1000billioncards2026.online/_download) · [Changelog](./CHANGELOG.md)
 
-本作为独立制作的非商业社区修订版。原作由神户小德创作，原作及相关素材的权利归各自权利人所有。社区修订版的内容及运营由维护者负责。
+## 制作与免责声明
 
-This is an independent, noncommercial community edition. Shenhu Xiaode created the original game. Rights to the original game and its assets remain with their respective holders. The community edition is maintained independently.
+本作是独立制作的非商业社区修订版。原作由神户小德创作，原作及相关素材的权利归各自权利人所有。历史人物数值、天赋、排名、稀有度和概率属于游戏设定，仅供娱乐，不应视为对现实人物的评价。人物资料可能存在简化、遗漏或误差，请以可靠史料为准。
 
-### 人物资料 · Biographical information
-
-游戏中的生卒年、职业、地区标注和人物介绍经过整理，可能有简化、遗漏或误差。请以可靠史料为准。游戏中的人物呈现不代表当事人、其亲属或相关机构的立场。
-
-Biographical summaries, dates, occupations, and region labels may be simplified, incomplete, or inaccurate. Check reliable historical sources for factual information. The portrayals do not speak for the people depicted, their families, or relevant institutions.
-
-### 卡片与玩法 · Cards and gameplay
-
-卡片数值、天赋、排名、稀有度与抽取概率为游戏设定，仅供娱乐。评分不宜作为对现实人物的评价。卡片、礼包和等级均无现金价值。
-
-Ratings, talents, rankings, rarity, and draw rates are game mechanics for entertainment. Card ratings are not assessments of real people. Cards, packs, and levels have no cash value.
-
-### 浏览器存档 · Browser saves
-
-进度保存在当前浏览器和站点下。使用同一浏览器和网址可继续游戏；换设备、换浏览器、换网址或清除网站数据前，请在「关于」导出 JSON，保管好文件。
-
-Progress is stored in the current browser for this site. Use the same browser and address to continue. Before changing devices, browsers, or addresses, or clearing site data, export a JSON copy from About and keep it safe.
-
-### 纠错与反馈 · Corrections and feedback
-
-本作按现状提供，人物资料的准确性、服务的持续可用性和浏览器数据的长期保存均无保证。若发现资料问题、显示问题或权利相关问题，请在项目反馈区提供页面、具体内容和参考来源。分享截图或存档前，请先检查里面是否包含你希望保留私密的信息。
-
-The game is provided as is. The project cannot guarantee the accuracy of all entries, uninterrupted availability, or long-term retention of browser data. To report an error, display issue, or rights concern, provide the affected page, details, and relevant sources in the project’s feedback area. Review screenshots and save files for information you want to keep private before sharing them.
-
-[在 GitHub 反馈 / Report on GitHub](https://github.com/ZXYKE0/1000billioncards-china-save-export-search-cheat-mode/issues)
+This is an independent, noncommercial community edition. Shenhu Xiaode created the original game. Rights to the original game and its assets remain with their respective holders. Ratings, rarities, talents, and draw rates are game mechanics for entertainment and are not assessments of real people. Biographical data may be simplified or inaccurate; consult reliable historical sources.
