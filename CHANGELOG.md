@@ -1,6 +1,6 @@
 # 2.0 版本
 
-- **东罗马人物与统一罗马名人包**：新增 100 位东罗马与拜占庭人物，并加入东罗马普通包、稀有包和名人包。「罗马名人包」现在同时包含原版罗马／拜占庭人物、新增罗马人物和新增东罗马人物，可在每 10 级的地区名人包选择中使用，也会在商店随机刷新。卡包使用紫金名人包构图，右下角为人像花冠。新增人物总评最高 165。
+- **东罗马人物与统一罗马名人包**：新增 100 位东罗马与拜占庭人物，并加入东罗马普通包和稀有包。独立的东罗马名人包已并入「罗马名人包」，合并包同时包含原版罗马／拜占庭人物、新增罗马人物和新增东罗马人物，可在每 10 级的地区名人包选择中使用，也会在商店随机刷新。卡包使用中国名人包同款红金构图，右下角为花冠、侧脸罗马头盔、羽冠和 `SPQR` 徽记。新增人物总评最高 165。人物出生地按当今国家或地区显示，君士坦丁堡出生人物按维护者规则归入希腊。
 - **职业分段愿望**：新增罗马与东罗马人物按年龄显示单一职业，不再用顿号并列职业；每个职业均有中英双语通用“此时的愿望”，UR 继续保留角色专属愿望。
 - **人物核对表**：原有《罗马新增人物_170人.xlsx》更新职业阶段，并新增《东罗马新增人物_100人.xlsx》，内含职业通用愿望和 UR 专属愿望页。
 - **罗马人物包**：新增 170 位罗马共和国与罗马帝国人物，覆盖皇帝、执政官、统帅和文官，并与既有中国、墨西哥及美国扩展人物去重。新增「罗马包」「稀有罗马包」「罗马名人包」，同步接入等级奖励、商店刷新和通用历史人物卡池。新增人物稀有度分布为 UR 9、SSR 50、SR 107、R 4。UR 的五项天赋全部进入前 100，每人至少一项进入前 50，并拥有独立的职业期与老年期愿望。
@@ -32,7 +32,7 @@
 
 Version 2.0 expands the historical roster, adds name search and collection filters, improves pack opening and milestone rewards, and introduces JSON save transfer and a separate cheat mode. The web edition includes an updated player letter and a pixel globe favicon.
 
-The Eastern Roman roster adds 100 deceased emperors, generals, officials, clerics, and scholars, with Eastern Roman, Rare Eastern Roman, and Eastern Roman Famous Packs. The unified Roman Famous Pack now includes original Roman and Byzantine cards, the previously added Roman roster, and the new Eastern Roman roster. It is available in the level-10 milestone chooser and the random shop shelf. Its purple-and-gold face matches the portrait and uses a detailed laurel emblem. New Roman and Eastern Roman cards are capped at 165.
+The Eastern Roman roster adds 100 deceased emperors, generals, officials, clerics, and scholars, with Eastern Roman and Rare Eastern Roman Packs. The separate Eastern Roman Famous Pack has been merged into the Roman Famous Pack, which now includes original Roman and Byzantine cards, the previously added Roman roster, and the new Eastern Roman roster. It is available in the level-10 milestone chooser and the random shop shelf. Its face uses the red-and-gold Chinese Famous Pack palette and a detailed laurel, Roman helmet, crest, and `SPQR` emblem. New Roman and Eastern Roman cards are capped at 165. Birthplaces show the present-day country or region, with Constantinople-born figures assigned to Greece under the maintainer’s rule.
 
 Roman and Eastern Roman cards now show one profession at a time by age. Each profession has a bilingual generic wish, while UR cards retain their character-specific wishes. Updated review workbooks list every character, profession stage, talent, source, and wish.
 
